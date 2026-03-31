@@ -1,0 +1,90 @@
+{
+  "shop": {
+    "name": "GIT hub",
+    "logo": "https://picsum.photos/seed/shoplogo/200/200",
+    "description": "Premium minimalist clothing for the modern individual. Quality over quantity, always.",
+    "whatsappNumber": "8857950160",
+    "email": "hello@vogueminimal.com",
+    "phone": "+1 (234) 567-890",
+    "address": "tipu sulatan road opposite of masjid e munawwara",
+    "locationUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25517.342525499458!2d77.29141737431638!3d19.1639398!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd1d7006febca95%3A0x67ac9d44b9181440!2sM.%20GALAXY%20THE%20BRAND%20HUB!5e1!3m2!1sen!2sin!4v1774859562239!5m2!1sen!2sin",
+    "instagramUrl": "https://instagram.com/vogueminimal",
+    "whatsappMessage": "Hello, I am interested in purchasing this product: {productName}. Here is the image URL: {productImage}. Could you provide more details?",
+    "whatsappCartMessage": "Hello, I want to order these products:\n{items}\n\nTotal: ₹{total}\n\nPlease confirm availability.",
+    "theme": {
+      "accentColor": "#000000",
+      "backgroundColor": "#ffffff",
+      "textColor": "#1a1a1a"
+    },
+    "banners": [
+      {
+        "id": "b1",
+        "image": "https://images.unsplash.com/photo-1441984908747-52f95c37734c?q=80&w=2070",
+        "title": "Summer Sale is Live",
+        "subtitle": "Get up to 50% off on selected items"
+      },
+      {
+        "id": "b2",
+        "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=2070",
+        "title": "New Collection 2026",
+        "subtitle": "Discover the latest trends in minimalism"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "1",
+      "name": "Classic White Tee",
+      "price": 25,
+      "originalPrice": 35,
+      "discount": 28,
+      "description": "100% organic cotton, perfect fit.",
+      "image": "https://picsum.photos/seed/shirt1/600/800",
+      "category": "Tops",
+      "onOffer": true,
+      "trending": true,
+      "mostSold": false,
+      "isLatest": true
+    },
+    {
+      "id": "2",
+      "name": "Black Slim Jeans",
+      "price": 65,
+      "description": "Durable denim with a touch of stretch.",
+      "image": "https://picsum.photos/seed/jeans1/600/800",
+      "category": "Bottoms",
+      "onOffer": false,
+      "trending": true,
+      "mostSold": true,
+      "isLatest": false
+    },
+    {
+      "id": "3",
+      "name": "Oversized Hoodie",
+      "price": 45,
+      "originalPrice": 55,
+      "discount": 18,
+      "description": "Cozy and stylish, available in multiple colors.",
+      "image": "https://picsum.photos/seed/hoodie1/600/800",
+      "category": "Outerwear",
+      "onOffer": true,
+      "trending": false,
+      "mostSold": true,
+      "isLatest": true
+    },
+    {
+      "id": "1774814009875",
+      "name": "plain tshirt",
+      "price": 200,
+      "originalPrice": 300,
+      "discount": 50,
+      "description": "Best quality cotton tshirt",
+      "image": "https://ik.imagekit.io/Fia2646/tshirt_N9j64A5dJ.jpg",
+      "category": "tshirt",
+      "onOffer": true,
+      "trending": true,
+      "mostSold": false,
+      "isLatest": false
+    }
+  ]
+}
